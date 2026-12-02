@@ -349,7 +349,7 @@ func special202612Climate(q *qst.QuestionnaireT) error {
 			"en": `Payoffs depending on future technological developments`,
 		},
 		{
-			"de": `Renditeunsicherheit aufgrund künftiger technologischer Entwicklungen`,
+			"de": `Renditeunsicherheit aufgrund physischer Klimarisiken`,
 			"en": `Payoffs depending on physical climate risks`,
 		},
 		{

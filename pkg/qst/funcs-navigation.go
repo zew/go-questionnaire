@@ -236,6 +236,7 @@ var askForConsent = map[int]bool{
 	9992: true,  //    not  agreed yet
 	9993: false, // already agreed, do not include
 
+	10001: false,
 	10003: false,
 	10007: false,
 	10009: false,
@@ -293,6 +294,7 @@ var askForConsent = map[int]bool{
 	10205: false,
 	10209: false,
 	10210: false,
+	10218: false,
 	10220: false,
 	10231: false,
 	10235: false,
@@ -305,6 +307,7 @@ var askForConsent = map[int]bool{
 	10278: false,
 	10281: false,
 	10297: false,
+	10305: false,
 	10307: false,
 	10311: false,
 	10315: false,
@@ -371,6 +374,7 @@ var askForConsent = map[int]bool{
 	11575: false,
 	11588: false,
 	11589: false,
+	11594: false,
 	11596: false,
 	11600: false,
 	11601: false,
@@ -476,10 +480,13 @@ var askForConsent = map[int]bool{
 	11779: false,
 	11780: false,
 	11781: false,
+	11782: false,
 	11783: false,
 	11785: false,
 	11786: false,
 	11787: false,
+	11788: false,
+	11789: false,
 }
 
 // fmtAskConsent_GDPR - which users get to see the "agree to terms and conditions" page

@@ -34,6 +34,8 @@ func Create(s qst.SurveyT) (*qst.QuestionnaireT, error) {
 	}
 
 	q.ShufflingVariations = 12
+	q.ShufflingRepetitions = 20 // => damit sich die Zufallsstreuung einzelner PRNG-Seeds ausmittelt und auch Fragen mit 10–15 Items jede Option auf Platz 1 abdecken
+	q.ShufflingRepetitions = 200
 
 	// page 0
 	{
@@ -228,19 +230,19 @@ func Create(s qst.SurveyT) (*qst.QuestionnaireT, error) {
 		agreement_de := `
 				<br>
 				Mit der  <i>Teilnahme an der Befragung</i> <br>
-				willige ich in die Verarbeitung meiner Umfragedaten 
-				gemäß den aktualisierten Datenschutzhinweisen ein, 
-				einschließlich der wissenschaftlichen Auswertung meiner Antworten. 
-				Ich kann meine Einwilligung jederzeit 
+				willige ich in die Verarbeitung meiner Umfragedaten
+				gemäß den aktualisierten Datenschutzhinweisen ein,
+				einschließlich der wissenschaftlichen Auswertung meiner Antworten.
+				Ich kann meine Einwilligung jederzeit
 				mit Wirkung für die Zukunft widerrufen.
 			`
 
 		agreement_en := `
 				<br>
 				By  <i>taking part in this survey</i>, <br>
-				I consent to the processing of my survey data, 
-				including the academic analysis of my responses, 
-				in accordance with the updated data privacy statement. 
+				I consent to the processing of my survey data,
+				including the academic analysis of my responses,
+				in accordance with the updated data privacy statement.
 				I may withdraw my consent at any time with future effect.
 			`
 		//
@@ -255,8 +257,8 @@ func Create(s qst.SurveyT) (*qst.QuestionnaireT, error) {
 				inp.Type = "textblock"
 				inp.ColSpan = gr.Cols
 				inp.Label = trl.S{
-					"de": `Wir haben unsere Datenschutzhinweise aktualisiert. 
-					Bitte nehmen Sie diese zur Kenntnis, 
+					"de": `Wir haben unsere Datenschutzhinweise aktualisiert.
+					Bitte nehmen Sie diese zur Kenntnis,
 					bevor Sie mit der Umfrage fortfahren.`,
 
 					"en": `We have updated our data protection terms.
@@ -956,8 +958,8 @@ func Create(s qst.SurveyT) (*qst.QuestionnaireT, error) {
 	if q.Survey.Year == 2026 && q.Survey.Month == 12 {
 
 		page := q.AddPage()
-		page.Label = trl.S{"de": "Ausblick 2026", "en": "Outlook 2026"}
-		page.Short = trl.S{"de": "Ausblick 2026", "en": "Outlook 2026	"}
+		page.Label = trl.S{"de": "Ausblick 2027", "en": "Outlook 2027"}
+		page.Short = trl.S{"de": "Ausblick 2027", "en": "Outlook 2027	"}
 		page.WidthMax("42rem")
 
 		{
@@ -973,14 +975,56 @@ func Create(s qst.SurveyT) (*qst.QuestionnaireT, error) {
 				inp.ColSpanLabel = 1
 				inp.ColSpanControl = 0
 				inp.Label = trl.S{
-					"de": `Was sind aus Ihrer Sicht die größten Chancen und Risiken für das Wirtschaftswachstum in Deutschland im Jahr 2027?`,
-					"en": `In your view, what are the greatest opportunities and risks for economic growth in Germany in 2027?`,
+					"de": `Was sind aus Ihrer Sicht die größten Chancen und Risiken für das Wirtschaftswachstum in Deutschland im Jahr 2027?
+						<br>
+						<br>
+					`,
+					"en": `In your view, what are the greatest opportunities and risks for economic growth in Germany in 2027?
+						<br>
+						<br>
+
+					`,
 				}.Outline("9.")
 			}
 			{
 				inp := gr.AddInput()
+				inp.Type = "textblock"
+				inp.ColSpan = gr.Cols
+				inp.ColSpanLabel = 1
+				inp.ColSpanControl = 0
+				inp.Label = trl.S{
+					"de": `Chancen`,
+					"en": `Opportunities`,
+				}
+				inp.LabelBottom()
+				inp.ControlTop()
+			}
+			{
+				inp := gr.AddInput()
 				inp.Type = "textarea"
-				inp.Name = "q9"
+				inp.Name = "sq9a"
+				inp.MaxChars = 600
+				inp.ColSpan = gr.Cols
+				inp.ColSpanLabel = 0
+				inp.ColSpanControl = 1
+			}
+			{
+				inp := gr.AddInput()
+				inp.Type = "textblock"
+				inp.ColSpan = gr.Cols
+				inp.ColSpanLabel = 1
+				inp.ColSpanControl = 0
+				inp.Label = trl.S{
+					"de": `Risiken`,
+					"en": `Risks`,
+				}
+				inp.LabelBottom()
+				inp.ControlTop()
+			}
+			{
+				inp := gr.AddInput()
+				inp.Type = "textarea"
+				inp.Name = "sq9b"
 				inp.MaxChars = 600
 				inp.ColSpan = gr.Cols
 				inp.ColSpanLabel = 0

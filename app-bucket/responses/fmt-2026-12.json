@@ -24,12 +24,13 @@
  		]
  	},
  	"closing_time": "0001-01-01T00:00:00Z",
- 	"md_5": "3bd723c712ecc3969855ece4ec4e1c98886a527113172ef1e0375aa69e407ff4",
+ 	"md_5": "477e62984de46bff6b77d0361ead412620ae0ed200085b4edceda12bfa7d568d",
  	"lang_codes": [
  		"de",
  		"en"
  	],
  	"shuffling_variations": 12,
+ 	"shuffling_repetitions": 200,
  	"allow_skip_forward": false,
  	"version_effective": 0,
  	"max_groups": 18,
@@ -323,7 +324,7 @@
  						{
  							"type": "textblock",
  							"label": {
- 								"de": "Wir haben unsere Da\u0026shy;tenschutzhinweise aktualisiert. \n\t\t\t\t\tBitte nehmen Sie diese zur Kenntnis, \n\t\t\t\t\tbevor Sie mit der Umfrage fortfahren.",
+ 								"de": "Wir haben unsere Da\u0026shy;tenschutzhinweise aktualisiert.\n\t\t\t\t\tBitte nehmen Sie diese zur Kenntnis,\n\t\t\t\t\tbevor Sie mit der Umfrage fortfahren.",
  								"en": "We have updated our data protection terms.\n\t\t\t\t\tPlease read and acknowledge it before continuing with the survey.\n\t\t\t\t\t"
  							},
  							"col_span": 3,
@@ -340,8 +341,8 @@
  							"name": "agree_gdpr_terms",
  							"type": "checkbox",
  							"label": {
- 								"de": "\n\t\t\t\t\u003cbr\u003e\n\t\t\t\tMit der  \u003ci\u003eTeilnahme an der Befragung\u003c/i\u003e \u003cbr\u003e\n\t\t\t\twillige ich in die Verarbeitung meiner Umfrageda\u0026shy;ten \n\t\t\t\tgemäß den aktualisierten Da\u0026shy;tenschutzhinweisen ein, \n\t\t\t\teinschließlich der wissenschaftlichen Auswertung meiner Ant\u0026shy;worten. \n\t\t\t\tIch kann meine Einwilligung jederzeit \n\t\t\t\tmit Wirkung für die Zukunft widerrufen.\n\t\t\t",
- 								"en": "\n\t\t\t\t\u003cbr\u003e\n\t\t\t\tBy  \u003ci\u003etaking part in this survey\u003c/i\u003e, \u003cbr\u003e\n\t\t\t\tI consent to the processing of my survey data, \n\t\t\t\tincluding the academic analysis of my responses, \n\t\t\t\tin acc\u0026shy;ordance with the updated data privacy statement. \n\t\t\t\tI may withdraw my consent at any time with future effect.\n\t\t\t"
+ 								"de": "\n\t\t\t\t\u003cbr\u003e\n\t\t\t\tMit der  \u003ci\u003eTeilnahme an der Befragung\u003c/i\u003e \u003cbr\u003e\n\t\t\t\twillige ich in die Verarbeitung meiner Umfrageda\u0026shy;ten\n\t\t\t\tgemäß den aktualisierten Da\u0026shy;tenschutzhinweisen ein,\n\t\t\t\teinschließlich der wissenschaftlichen Auswertung meiner Ant\u0026shy;worten.\n\t\t\t\tIch kann meine Einwilligung jederzeit\n\t\t\t\tmit Wirkung für die Zukunft widerrufen.\n\t\t\t",
+ 								"en": "\n\t\t\t\t\u003cbr\u003e\n\t\t\t\tBy  \u003ci\u003etaking part in this survey\u003c/i\u003e, \u003cbr\u003e\n\t\t\t\tI consent to the processing of my survey data,\n\t\t\t\tincluding the academic analysis of my responses,\n\t\t\t\tin acc\u0026shy;ordance with the updated data privacy statement.\n\t\t\t\tI may withdraw my consent at any time with future effect.\n\t\t\t"
  							},
  							"col_span": 3,
  							"col_span_label": 1,
@@ -386,12 +387,12 @@
  						{
  							"name": "gdpr_agreement_de",
  							"type": "hidden",
- 							"response": "\n\t\t\t\t\u003cbr\u003e\n\t\t\t\tMit der  \u003ci\u003eTeilnahme an der Befragung\u003c/i\u003e \u003cbr\u003e\n\t\t\t\twillige ich in die Verarbeitung meiner Umfragedaten \n\t\t\t\tgemäß den aktualisierten Datenschutzhinweisen ein, \n\t\t\t\teinschließlich der wissenschaftlichen Auswertung meiner Antworten. \n\t\t\t\tIch kann meine Einwilligung jederzeit \n\t\t\t\tmit Wirkung für die Zukunft widerrufen.\n\t\t\t"
+ 							"response": "\n\t\t\t\t\u003cbr\u003e\n\t\t\t\tMit der  \u003ci\u003eTeilnahme an der Befragung\u003c/i\u003e \u003cbr\u003e\n\t\t\t\twillige ich in die Verarbeitung meiner Umfragedaten\n\t\t\t\tgemäß den aktualisierten Datenschutzhinweisen ein,\n\t\t\t\teinschließlich der wissenschaftlichen Auswertung meiner Antworten.\n\t\t\t\tIch kann meine Einwilligung jederzeit\n\t\t\t\tmit Wirkung für die Zukunft widerrufen.\n\t\t\t"
  						},
  						{
  							"name": "gdpr_agreement_en",
  							"type": "hidden",
- 							"response": "\n\t\t\t\t\u003cbr\u003e\n\t\t\t\tBy  \u003ci\u003etaking part in this survey\u003c/i\u003e, \u003cbr\u003e\n\t\t\t\tI consent to the processing of my survey data, \n\t\t\t\tincluding the academic analysis of my responses, \n\t\t\t\tin accordance with the updated data privacy statement. \n\t\t\t\tI may withdraw my consent at any time with future effect.\n\t\t\t"
+ 							"response": "\n\t\t\t\t\u003cbr\u003e\n\t\t\t\tBy  \u003ci\u003etaking part in this survey\u003c/i\u003e, \u003cbr\u003e\n\t\t\t\tI consent to the processing of my survey data,\n\t\t\t\tincluding the academic analysis of my responses,\n\t\t\t\tin accordance with the updated data privacy statement.\n\t\t\t\tI may withdraw my consent at any time with future effect.\n\t\t\t"
  						},
  						{
  							"name": "gdpr_terms_version",
@@ -4660,16 +4661,16 @@
  		},
  		{
  			"label": {
- 				"de": "Ausblick 2026",
- 				"en": "Outlook 2026"
+ 				"de": "Ausblick 2027",
+ 				"en": "Outlook 2027"
  			},
  			"description": {
  				"de": "",
  				"en": ""
  			},
  			"short": {
- 				"de": "Ausblick 2026",
- 				"en": "Outlook 2026\t"
+ 				"de": "Ausblick 2027",
+ 				"en": "Outlook 2027\t"
  			},
  			"style": {
  				"desktop": {
@@ -4698,14 +4699,103 @@
  						{
  							"type": "textblock",
  							"label": {
- 								"de": "\u003cb\u003e9.\u003c/b\u003e \u0026nbsp; Ausblick 2027: Was sind aus Ihrer Sicht die größten Chancen und Risiken für das Wirt\u0026shy;schaftswachstum in Deutsch\u0026shy;land im Jahr 2027?",
- 								"en": "\u003cb\u003e9.\u003c/b\u003e \u0026nbsp; Outlook 2027: In your view, what are the greatest opportunities and risks for eco\u0026shy;nom\u0026shy;ic growth in Ger\u0026shy;ma\u0026shy;ny in 2027?"
+ 								"de": "\u003cb\u003e9.\u003c/b\u003e \u0026nbsp; Was sind aus Ihrer Sicht die größten Chancen und Risiken für das Wirt\u0026shy;schaftswachstum in Deutsch\u0026shy;land im Jahr 2027?\n\t\t\t\t\t\t\u003cbr\u003e\n\t\t\t\t\t\t\u003cbr\u003e\n\t\t\t\t\t",
+ 								"en": "\u003cb\u003e9.\u003c/b\u003e \u0026nbsp; In your view, what are the greatest opportunities and risks for eco\u0026shy;nom\u0026shy;ic growth in Ger\u0026shy;ma\u0026shy;ny in 2027?\n\t\t\t\t\t\t\u003cbr\u003e\n\t\t\t\t\t\t\u003cbr\u003e\n\n\t\t\t\t\t"
  							},
  							"col_span": 3,
  							"col_span_label": 1
  						},
  						{
- 							"name": "q9",
+ 							"type": "textblock",
+ 							"label": {
+ 								"de": "Chancen",
+ 								"en": "Opportunities"
+ 							},
+ 							"col_span": 3,
+ 							"col_span_label": 1,
+ 							"style_label": {
+ 								"desktop": {
+ 									"grid_container_style": {},
+ 									"box_style": {},
+ 									"grid_item_style": {
+ 										"align_self": "end"
+ 									},
+ 									"text_style": {}
+ 								},
+ 								"mobile": {
+ 									"grid_container_style": {},
+ 									"box_style": {},
+ 									"grid_item_style": {},
+ 									"text_style": {}
+ 								}
+ 							},
+ 							"style_control": {
+ 								"desktop": {
+ 									"grid_container_style": {},
+ 									"box_style": {},
+ 									"grid_item_style": {
+ 										"align_self": "start"
+ 									},
+ 									"text_style": {}
+ 								},
+ 								"mobile": {
+ 									"grid_container_style": {},
+ 									"box_style": {},
+ 									"grid_item_style": {},
+ 									"text_style": {}
+ 								}
+ 							}
+ 						},
+ 						{
+ 							"name": "sq9a",
+ 							"type": "textarea",
+ 							"max_chars": 600,
+ 							"col_span": 3,
+ 							"col_span_control": 1
+ 						},
+ 						{
+ 							"type": "textblock",
+ 							"label": {
+ 								"de": "Risiken",
+ 								"en": "Risks"
+ 							},
+ 							"col_span": 3,
+ 							"col_span_label": 1,
+ 							"style_label": {
+ 								"desktop": {
+ 									"grid_container_style": {},
+ 									"box_style": {},
+ 									"grid_item_style": {
+ 										"align_self": "end"
+ 									},
+ 									"text_style": {}
+ 								},
+ 								"mobile": {
+ 									"grid_container_style": {},
+ 									"box_style": {},
+ 									"grid_item_style": {},
+ 									"text_style": {}
+ 								}
+ 							},
+ 							"style_control": {
+ 								"desktop": {
+ 									"grid_container_style": {},
+ 									"box_style": {},
+ 									"grid_item_style": {
+ 										"align_self": "start"
+ 									},
+ 									"text_style": {}
+ 								},
+ 								"mobile": {
+ 									"grid_container_style": {},
+ 									"box_style": {},
+ 									"grid_item_style": {},
+ 									"text_style": {}
+ 								}
+ 							}
+ 						},
+ 						{
+ 							"name": "sq9b",
  							"type": "textarea",
  							"max_chars": 600,
  							"col_span": 3,
@@ -7232,7 +7322,7 @@
  						{
  							"type": "textblock",
  							"label": {
- 								"de": "Renditeunsi\u0026shy;cherheit aufgrund künftiger technologischer Entwicklungen",
+ 								"de": "Renditeunsi\u0026shy;cherheit aufgrund physischer Klimarisiken",
  								"en": "Payoffs depending on physical climate risks"
  							},
  							"col_span": 1,

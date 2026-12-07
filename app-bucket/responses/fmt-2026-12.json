@@ -24,7 +24,7 @@
  		]
  	},
  	"closing_time": "0001-01-01T00:00:00Z",
- 	"md_5": "477e62984de46bff6b77d0361ead412620ae0ed200085b4edceda12bfa7d568d",
+ 	"md_5": "9d177c5f5a01e28f684659b7d6735ec103d7d7bd039c2ef98f34d9a038d8bfbd",
  	"lang_codes": [
  		"de",
  		"en"
@@ -5207,8 +5207,8 @@
  						{
  							"type": "textblock",
  							"label": {
- 								"de": "\u003cb\u003e2.\u003c/b\u003e \u0026nbsp; Skizzieren Sie, wenn Sie möchten, stichpunktartig, welche Ansätze Sie für besonders vielversprechend halten, um eine klimaneu\u0026shy;trale Wirt\u0026shy;schaft zu erreichen.",
- 								"en": "\u003cb\u003e2.\u003c/b\u003e \u0026nbsp; Please feel free to outline, in bullet points, which approaches you consider particularly promising for achieving a climate-neu\u0026shy;tral econ\u0026shy;o\u0026shy;my."
+ 								"de": "\u003cb\u003e2.\u003c/b\u003e \u0026nbsp; Welchen Weg halten Sie für am vielversprechendsten, um eine klimaneu\u0026shy;trale Wirt\u0026shy;schaft zu erreichen? \n\t\t\t\t\t\tBitte skizzieren Sie, wenn Sie möchten, wie dieser Ihrer Einschätzung nach wirken könnte.",
+ 								"en": "\u003cb\u003e2.\u003c/b\u003e \u0026nbsp; Which approach do you consider most promising for achieving a climate-neu\u0026shy;tral econ\u0026shy;o\u0026shy;my? \n\t\t\t\t\t\tPlease feel free to outline how you expect it to work."
  							},
  							"col_span": 3,
  							"col_span_label": 1

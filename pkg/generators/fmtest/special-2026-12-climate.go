@@ -110,8 +110,10 @@ func special202612Climate(q *qst.QuestionnaireT) error {
 			inp.ColSpanLabel = 1
 			inp.ColSpanControl = 0
 			inp.Label = trl.S{
-				"de": `Skizzieren Sie, wenn Sie möchten, stichpunktartig, welche Ansätze Sie für besonders vielversprechend halten, um eine klimaneutrale Wirtschaft zu erreichen.`,
-				"en": `Please feel free to outline, in bullet points, which approaches you consider particularly promising for achieving a climate-neutral economy.`,
+				"de": `Welchen Weg halten Sie für am vielversprechendsten, um eine klimaneutrale Wirtschaft zu erreichen? 
+						Bitte skizzieren Sie, wenn Sie möchten, wie dieser Ihrer Einschätzung nach wirken könnte.`,
+				"en": `Which approach do you consider most promising for achieving a climate-neutral economy? 
+						Please feel free to outline how you expect it to work.`,
 			}.Outline("2.")
 		}
 		{
